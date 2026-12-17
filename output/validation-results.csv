@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 valid records,160 valid records,PASS,Final output checked
+T02,Empty input,Empty input rejected,Input file is empty,PASS,Empty file correctly rejected
+T03,Constraint violation,Duplicate event_id detected,Duplicate event_id detected,PASS,Duplicate event_id check completed
