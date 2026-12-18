@@ -47,3 +47,46 @@ py src/validate_etl.py
 
 ## Conclusion
 The incremental ETL pipeline was implemented successfully. The final output contains 160 records, and all three validation tests passed.
+
+## Day 3 – Warehouse Table Validation
+
+### Objective
+Validate warehouse tables by checking row counts, amount sums, duplicate keys, and replay consistency.
+
+### Tools Used
+- Python
+- Pandas
+- SQL
+- Visual Studio Code
+
+### Validation Results
+
+| Test | Description | Result |
+|---|---|---|
+| T01 | Row Count Validation | PASS |
+| T02 | Amount Sum Validation | PASS |
+| T03 | Duplicate event_id | PASS |
+| T04 | Duplicate order_id | PASS |
+| T05 | Normal Input | PASS |
+| T06 | Empty Input | PASS |
+| T07 | Duplicate event ID | PASS |
+| T08 | Replay Validation | PASS |
+
+### Key Results
+- Total Records: 160
+- Total Amount: 83,009
+- Duplicate event_id: 0
+- Duplicate order_id: 0
+- Replay Test: Output unchanged
+
+### Files Created
+- `src/validate_warehouse.py`
+- `src/test_validation_cases.py`
+- `sql/warehouse_validation.sql`
+- `output/warehouse-validation-results.csv`
+- `output/additional-test-results.csv`
+
+### Conclusion
+Successfully completed warehouse table validation using Python and Pandas. All validation tests passed, and replay testing confirmed that the output remained unchanged.
+
+Note: SQL validation queries were prepared but not executed against a database.

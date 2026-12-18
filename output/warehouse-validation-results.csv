@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Row Count Validation,160,160,PASS,Total records checked
+T02,Amount Sum Validation,83009,83009,PASS,Total amount calculated
+T03,Duplicate event_id,0,0,PASS,Duplicate event IDs checked
+T04,Duplicate order_id,0,0,PASS,Duplicate order IDs checked

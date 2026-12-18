@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T05,Normal Input,Valid input received,Valid input received,PASS,Records found: 160
+T06,Empty Input,Missing input detected,Missing input detected,PASS,Empty test file checked
+T07,Duplicate event ID,Duplicate event ID detected,Duplicate event ID detected,PASS,Duplicate count: 1
