@@ -90,3 +90,32 @@ Validate warehouse tables by checking row counts, amount sums, duplicate keys, a
 Successfully completed warehouse table validation using Python and Pandas. All validation tests passed, and replay testing confirmed that the output remained unchanged.
 
 Note: SQL validation queries were prepared but not executed against a database.
+
+## Day 4 – Document Pipeline Recovery
+
+### Objective
+Demonstrate recovery from partial pipeline runs and late-arriving events.
+
+### Implementation
+- Processed 80 records as a partial run.
+- Recovered the remaining 80 records.
+- Added one synthetic late-arriving event.
+- Checked duplicate event IDs.
+- Saved the recovered output.
+
+### Validation
+Performed three validation tests:
+- T01: Normal recovery – PASS
+- T02: Missing input – PASS
+- T03: Duplicate event ID – PASS
+
+### Output Files
+- `output/recovered-data.csv`
+- `output/validation-results.csv`
+- `output/recovery_runbook.md`
+
+### Final Result
+Successfully recovered 160 original records and processed one synthetic late event, producing 161 records.
+
+### Tools
+Python, Pandas, VS Code.

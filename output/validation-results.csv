@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,160 valid records,160 valid records,PASS,Final output checked
-T02,Empty input,Empty input rejected,Input file is empty,PASS,Empty file correctly rejected
-T03,Constraint violation,Duplicate event_id detected,Duplicate event_id detected,PASS,Duplicate event_id check completed
+T01,Normal recovery,161 records,161 records,PASS,Recovered output checked
+T02,Missing input,Missing file detected,Missing file detected,PASS,File existence check
+T03,Duplicate event ID,Duplicate detected,Duplicate detected,PASS,Synthetic duplicate event added for testing
